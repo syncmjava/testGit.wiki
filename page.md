@@ -1,3 +1,0 @@
-* AbstractAuthenticationProcessingFilter
-* AuthenticationFailureHandler
-* AuthenticationManager
