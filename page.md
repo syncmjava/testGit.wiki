@@ -1,2 +1,3 @@
-AbstractAuthenticationProcessingFilter
-AuthenticationFailureHandler
+* AbstractAuthenticationProcessingFilter
+* AuthenticationFailureHandler
+* AuthenticationManager
