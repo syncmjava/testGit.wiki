@@ -18,3 +18,20 @@ Welcome to the testGit wiki!
 	git merge upstrmtestProj/testProj-dev
 	
 	git push origin testProj-dev
+
+
+ps -aux | grep -i java
+
+
+
+
+在merge回主分支前，在本地做了rebase
+1、git fetch origin
+2、git rebase -i origin/master
+3、选择 s 选项
+4、git add
+5、git rebase --continue
+6、填写 commit message
+7、git push origin feature
+8、发起mr请求，source branch 为 feature, target branch 为master
+9、发现会有冲突
