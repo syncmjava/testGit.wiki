@@ -38,3 +38,6 @@ ps -aux | grep -i java
 
 
 https://www.gulpjs.com.cn/
+
+autot
+Capybara
