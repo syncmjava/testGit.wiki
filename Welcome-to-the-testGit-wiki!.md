@@ -46,3 +46,5 @@ https://www.gulpjs.com.cn/
 * Kibana
 
 http://go-echo.org/middleware/ecsrf/
+
+ProceedingJoinPoint
