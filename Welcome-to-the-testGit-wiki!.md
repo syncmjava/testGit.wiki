@@ -65,3 +65,8 @@ https://www.cnblogs.com/sghy/p/6840925.html
 
 npm config set proxy=http://localhost:7001
 npm config set registry=http://registry.npmjs.org
+
+
+
+
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
