@@ -57,3 +57,6 @@ xmind、axure
 
 
 https://blog.csdn.net/Enl0ve/article/details/77838376?locationNum=3&fps=1
+
+
+-spring.profiles.active
