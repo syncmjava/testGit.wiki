@@ -60,3 +60,8 @@ https://blog.csdn.net/Enl0ve/article/details/77838376?locationNum=3&fps=1
 
 
 -spring.profiles.active
+
+https://www.cnblogs.com/sghy/p/6840925.html
+
+npm config set proxy=http://localhost:7001
+npm config set registry=http://registry.npmjs.org
