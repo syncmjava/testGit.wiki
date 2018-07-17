@@ -88,3 +88,5 @@ https://www.cnblogs.com/lishijia/p/5897236.html
 
 ps -aux | grep -i java
 https://blog.csdn.net/chi1130/article/details/73382427
+
+http://www.leftso.com/blog/111.html
