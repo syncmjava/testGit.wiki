@@ -91,5 +91,7 @@ https://blog.csdn.net/chi1130/article/details/73382427
 
 http://www.leftso.com/blog/111.html
 
-htop
+htop(you can filter or collapse / uncollapse all threads under the same process)
+
+
 nmon
