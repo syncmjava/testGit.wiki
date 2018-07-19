@@ -104,3 +104,5 @@ Merge remote-tracking branch 'origin/feat-testtest' into feat-testtest
 https://www.cnblogs.com/kidsitcn/p/5339382.html
 
 https://blog.csdn.net/AnJingZuo/article/details/52785539
+
+ssh -L 6066:remoteip-proxy-an:6066 pcip -Nf
