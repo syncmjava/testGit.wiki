@@ -17,4 +17,7 @@ JAVA_OPTS="\
 -XX:+PrintGCDetails \
 -XX:+PrintGCDateStamps" \
 
-java $JAVA_OPTS -jar /testspringB/testspringboot.jar --spring.profiles.active=staging &>/dev/null
+java $JAVA_OPTS -jar /testspringB/testspringboot.jar --spring.profiles.active=staging  >/tomcat.out #&>/dev/null
+
+
+https://www.cnblogs.com/softidea/p/5751596.html
