@@ -16,3 +16,5 @@ http://cache.baiducontent.com/c?m=9d78d513d99907e91afa950e5e579c3a484381136d898b
 
 
 https://hc.apache.org/httpcomponents-asyncclient-ga/examples.html
+
+https://www.cnblogs.com/zhuawang/p/5213192.html
