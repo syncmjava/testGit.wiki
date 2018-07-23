@@ -24,3 +24,5 @@ http://www.mybatis.org/generator/configreference/xmlconfig.html
 https://www.w3.org/Protocols/rfc2616/rfc2616-sec15.html#sec15.1.3
 
 https://blog.csdn.net/dylanzr/article/details/52135196
+
+http://javatechnology.net/spring/spring-batch-job-execute-eclipse/
