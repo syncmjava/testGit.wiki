@@ -115,3 +115,5 @@ java -Djava.security.egd=file:/tt/urandom -Djava.net.preferIPv4Stack=true -XX:+U
 sudo systemctl
 
 http://man.linuxde.net/systemctl
+
+http://man.linuxde.net/rpm
