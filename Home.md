@@ -20,3 +20,5 @@ https://hc.apache.org/httpcomponents-asyncclient-ga/examples.html
 https://www.cnblogs.com/zhuawang/p/5213192.html
 
 http://www.mybatis.org/generator/configreference/xmlconfig.html
+
+https://www.w3.org/Protocols/rfc2616/rfc2616-sec15.html#sec15.1.3
