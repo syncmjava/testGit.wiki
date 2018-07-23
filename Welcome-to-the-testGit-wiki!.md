@@ -109,3 +109,9 @@ ssh -L 6066:remoteip-proxy-an:6066 pcip -Nf
 
 -Dspring.profiles.active="dev"
 -Dspring.batch.job.names="JobId"  
+
+
+java -Djava.security.egd=file:/tt/urandom -Djava.net.preferIPv4Stack=true -XX:+UseG2GC -verbose:gc -Xloggc:/chm/logs
+sudo systemctl
+
+http://man.linuxde.net/systemctl
