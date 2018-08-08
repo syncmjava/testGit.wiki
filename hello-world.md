@@ -26,3 +26,16 @@
 * http://php.net/manual/ja/book.pdo.php
 * http://php.net/manual/ja/book.mysqli.php
 * https://qiita.com/rinkun/items/7521e3d7be8c6e915f9d
+
+
+***
+
+* https://qiita.com/suin/items/fd996de8c5d58d95047d
+* https://www.slideshare.net/masuda220/ss-59756718
+* https://www.slideshare.net/masuda220/part2-7569648
+* https://tech.misoca.jp/entry/2017/03/13/132014
+* https://qiita.com/KevinFQ/items/ca68a3001bae19f92879
+* https://knowledge.sakura.ad.jp/13265/
+* https://nvie.com/posts/a-successful-git-branching-model/
+* http://tracpath.com/bootcamp/learning_git_git_flow.html
+* https://qiita.com/hirokidaichi/items/d6c473d8011bd9330e63
