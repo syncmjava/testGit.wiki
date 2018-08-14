@@ -2,3 +2,6 @@
 * swarm
 1. https://docs.docker.com/get-started/part4/#set-up-your-swarm
 2. http://yum.oracle.com/getting-started.html
+
+* sudo /sbin/vboxconfig
+1. https://blog.csdn.net/jiekou0376/article/details/80454808
