@@ -4,4 +4,6 @@
 2. http://yum.oracle.com/getting-started.html
 
 * sudo /sbin/vboxconfig
+1. yum install gcc
+2. sudo yum install "kernel-devel-uname-r == $(uname -r)"
 1. https://blog.csdn.net/jiekou0376/article/details/80454808
