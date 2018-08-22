@@ -11,3 +11,7 @@
 actor
 * https://blog.csdn.net/zhaodedong/article/details/73441303
 * https://akka.io/
+
+***
+kubectl
+* https://www.oschina.net/question/2601623_2159584
