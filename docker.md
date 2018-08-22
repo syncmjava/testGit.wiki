@@ -15,3 +15,4 @@
 
 * k8s
 1. https://www.kubernetes.org.cn/4256.html
+2. https://blog.csdn.net/carter115/article/details/50986531
