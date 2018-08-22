@@ -12,3 +12,6 @@
 * linux
 1. http://blog.chinaunix.net/uid-20788636-id-4308527.html
 2. https://blog.csdn.net/wh8_2011/article/details/52711344
+
+* k8s
+1. https://www.kubernetes.org.cn/4256.html
