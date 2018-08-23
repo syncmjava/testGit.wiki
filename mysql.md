@@ -3,3 +3,7 @@
 * https://blog.csdn.net/whoamiyang/article/details/51901888 
 * http://ronaldbradford.com/blog/understanding-innodb-mvcc-2009-07-15/
 * https://blog.csdn.net/bigtree_3721/article/details/79463705
+
+***
+* エキスパートのためのMySQL[運用+管理]トラブルシューティングガイド_読書メモ
+  1. https://gist.github.com/gushernobindsme/c22df1917e6af97cf429d24d2cc9a2a8
