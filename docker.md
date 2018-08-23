@@ -18,3 +18,4 @@
 2. https://blog.csdn.net/carter115/article/details/50986531
 3. https://qiita.com/mihirat/items/ebb0833d50c882398b0f
 4. https://kubernetes.io/docs/tasks/tools/install-kubectl/#configure-kubectl
+5. https://blog.csdn.net/liumiaocn/article/details/73913597
