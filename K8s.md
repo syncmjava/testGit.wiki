@@ -21,3 +21,7 @@ kubelet 和 kube-proxy
 7. kube-dnsmasq1.4.tar
 8. kubedns1.8.tar
 9. kubernetes-1.4.7.tar.gz
+
+***
+
+1. https://blog.csdn.net/u011641865/article/details/73845460
