@@ -28,3 +28,7 @@ kubelet 和 kube-proxy
 ***
 
 1. https://blog.csdn.net/u011641865/article/details/73845460
+
+***
+* Kubernetes在CentOS7下二进制文件离线安装
+1. https://blog.csdn.net/qq_36349607/article/details/52987167
