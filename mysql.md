@@ -10,4 +10,4 @@
 
 ***
 * MVCC理解
-  1.https://blog.csdn.net/chen77716/article/details/6742128
+  1. https://blog.csdn.net/chen77716/article/details/6742128
