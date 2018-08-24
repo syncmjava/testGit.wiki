@@ -1,4 +1,5 @@
-etcd
+* etcd
+   1. https://blog.csdn.net/dream_broken/article/details/52671344
 flannel
 docker
 kube-apiserver
