@@ -7,3 +7,7 @@
 ***
 * エキスパートのためのMySQL[運用+管理]トラブルシューティングガイド_読書メモ
   1. https://gist.github.com/gushernobindsme/c22df1917e6af97cf429d24d2cc9a2a8
+
+***
+* MVCC理解
+  1.https://blog.csdn.net/chen77716/article/details/6742128
