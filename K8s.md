@@ -10,3 +10,14 @@ kubelet 和 kube-proxy
 
 * Kubernetes集群中共使用4台服务器：1台Master节点，3台Node节点，其中etcd/flannel/docker以在yum在线的方式的进行安装，kube-apiserver  kube-controller-manager kube-scheduler kube-proxy以Docker容器的方式运行，
 * kubelete和kube-proxy以手动的方式下载可执行文件并编写启动脚本进行安装。
+
+***
+ docker-engine-1.12.5-1.el7.centos.x86_64.rpm
+    docker-engine-selinux-1.12.5-1.el7.centos.noarch.rpm
+    exechealthz1.2.tar
+    grafana.tar
+    heapster.tar
+    influxdb.tar
+    kube-dnsmasq1.4.tar
+    kubedns1.8.tar
+    kubernetes-1.4.7.tar.gz
