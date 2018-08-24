@@ -7,3 +7,6 @@ kube-scheduler
 dns
 k8s node节点需要安装：
 kubelet 和 kube-proxy
+
+* Kubernetes集群中共使用4台服务器：1台Master节点，3台Node节点，其中etcd/flannel/docker以在yum在线的方式的进行安装，kube-apiserver  kube-controller-manager kube-scheduler kube-proxy以Docker容器的方式运行，
+* kubelete和kube-proxy以手动的方式下载可执行文件并编写启动脚本进行安装。
