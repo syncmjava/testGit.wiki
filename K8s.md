@@ -12,8 +12,10 @@ kubelet 和 kube-proxy
 * kubelete和kube-proxy以手动的方式下载可执行文件并编写启动脚本进行安装。
 
 ***
-1. docker-engine-1.12.5-1.el7.centos.x86_64.rpm
-2. docker-engine-selinux-1.12.5-1.el7.centos.noarch.rpm
+* yum localinstall -y docker-engine*
+  1. docker-engine-1.12.5-1.el7.centos.x86_64.rpm
+  2. docker-engine-selinux-1.12.5-1.el7.centos.noarch.rpm
+*
 3. exechealthz1.2.tar
 4. grafana.tar
 5. heapster.tar
