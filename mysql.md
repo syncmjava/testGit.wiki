@@ -17,3 +17,4 @@
 1. https://blog.csdn.net/qq271859852/article/details/79284740
 * X锁, S锁, GAP锁
 1. https://www.cnblogs.com/crazylqy/p/7689447.html
+2. https://www.cnblogs.com/luyucheng/p/6297752.html
