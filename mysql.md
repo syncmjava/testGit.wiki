@@ -18,3 +18,7 @@
 * X锁, S锁, GAP锁
 1. https://www.cnblogs.com/crazylqy/p/7689447.html
 2. https://www.cnblogs.com/luyucheng/p/6297752.html
+
+***
+* MySQL中一些查看事务和锁情况的常用语句
+1. https://blog.csdn.net/zyz511919766/article/details/49335729
