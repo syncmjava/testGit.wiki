@@ -16,6 +16,7 @@
 ***
 * MySQL死锁case分析
 1. https://blog.csdn.net/qq271859852/article/details/79284740
+2. https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html
 * X锁, S锁, GAP锁
 1. https://www.cnblogs.com/crazylqy/p/7689447.html
 2. https://www.cnblogs.com/luyucheng/p/6297752.html
