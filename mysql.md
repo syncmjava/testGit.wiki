@@ -15,3 +15,5 @@
 ***
 * MySQL死锁case分析
 1. https://blog.csdn.net/qq271859852/article/details/79284740
+* X锁, S锁, GAP锁
+2. https://www.cnblogs.com/crazylqy/p/7689447.html
