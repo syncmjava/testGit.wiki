@@ -20,5 +20,7 @@
 2. https://www.cnblogs.com/luyucheng/p/6297752.html
 
 ***
+* 查看正在执行的事务、锁、等待
+1. https://blog.csdn.net/stubborn_cow/article/details/48468583
 * MySQL中一些查看事务和锁情况的常用语句
 1. https://blog.csdn.net/zyz511919766/article/details/49335729
