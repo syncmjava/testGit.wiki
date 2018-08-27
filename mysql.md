@@ -11,6 +11,7 @@
 ***
 * MVCC理解
   1. https://blog.csdn.net/chen77716/article/details/6742128
+  2. https://qiita.com/nkriskeeic/items/24b7714b749d38bba87b
 
 ***
 * MySQL死锁case分析
