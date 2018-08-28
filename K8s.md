@@ -36,3 +36,7 @@ kubelet 和 kube-proxy
 ***
 * kubernetes 1.8 单机部署
 1. https://yq.aliyun.com/articles/523821?spm=5176.10695662.1996646101.searchclickresult.2171605cGdi1OL
+
+***
+* flanneld
+1. https://segmentfault.com/a/1190000014939121?utm_source=index-hottest
