@@ -40,3 +40,7 @@ kubelet 和 kube-proxy
 ***
 * flanneld
 1. https://segmentfault.com/a/1190000014939121?utm_source=index-hottest
+
+***
+* kubeadm
+1. https://blog.csdn.net/u012570862/article/details/80150988
