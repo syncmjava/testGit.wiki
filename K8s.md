@@ -32,3 +32,7 @@ kubelet 和 kube-proxy
 ***
 * Kubernetes在CentOS7下二进制文件离线安装
 1. https://blog.csdn.net/qq_36349607/article/details/52987167
+
+***
+* kubernetes 1.8 单机部署
+1. https://yq.aliyun.com/articles/523821?spm=5176.10695662.1996646101.searchclickresult.2171605cGdi1OL
