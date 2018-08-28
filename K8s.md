@@ -1,11 +1,13 @@
 * etcd
    1. https://blog.csdn.net/dream_broken/article/details/52671344
-flannel
-docker
-kube-apiserver
-kube-controller-manager 
-kube-scheduler 
-dns
+   2. https://www.cnblogs.com/skymyyang/p/9067280.html
+   3. https://etcd.readthedocs.io/en/latest/index.html
+* flannel
+* docker
+* kube-apiserver
+* kube-controller-manager 
+* kube-scheduler 
+* dns
 k8s node节点需要安装：
 kubelet 和 kube-proxy
 
