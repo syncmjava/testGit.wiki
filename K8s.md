@@ -46,3 +46,7 @@ kubelet 和 kube-proxy
 ***
 * kubeadm
 1. https://blog.csdn.net/u012570862/article/details/80150988
+
+***
+* Kubernetes-应用部署问题定位和处理
+1. https://www.kubernetes.org.cn/4354.html
