@@ -20,3 +20,4 @@
 4. https://kubernetes.io/docs/tasks/tools/install-kubectl/#configure-kubectl
 5. https://blog.csdn.net/liumiaocn/article/details/73913597
 6. https://yq.aliyun.com/articles/221687
+7. https://blog.csdn.net/nklinsirui/article/details/80581286#centos-rhel-fedora
