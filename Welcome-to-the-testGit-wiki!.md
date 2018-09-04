@@ -42,7 +42,7 @@ https://www.gulpjs.com.cn/
 
 * autot
   
-   Capybara
+* Capybara
 * HttpAsyncClient的连接池使用
 * Kibana
 
