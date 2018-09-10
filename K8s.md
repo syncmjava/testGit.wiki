@@ -50,3 +50,11 @@ kubelet 和 kube-proxy
 ***
 * Kubernetes-应用部署问题定位和处理
 1. https://www.kubernetes.org.cn/4354.html
+*
+***
+* kubernetes集群安装配置
+1. http://blog.51cto.com/wwdhks/2154711
+2. https://blog.csdn.net/real_myth/article/details/78719244
+3. https://m.aliyun.com/yunqi/articles/79486
+4. https://www.cnblogs.com/zhenyuyaodidiao/p/6501434.html
+5. https://blog.csdn.net/running_free/article/details/78388948
