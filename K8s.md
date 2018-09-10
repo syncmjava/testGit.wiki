@@ -59,3 +59,4 @@ kubelet 和 kube-proxy
 4. https://www.cnblogs.com/zhenyuyaodidiao/p/6501434.html
 5. https://blog.csdn.net/running_free/article/details/78388948
 6. https://blog.csdn.net/u014042372/article/details/80582287
+7. https://www.cnblogs.com/CloudMan6/p/8667779.html
