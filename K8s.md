@@ -60,3 +60,4 @@ kubelet 和 kube-proxy
 5. https://blog.csdn.net/running_free/article/details/78388948
 6. https://blog.csdn.net/u014042372/article/details/80582287
 7. https://www.cnblogs.com/CloudMan6/p/8667779.html
+8. kubectl describe pod PodName
