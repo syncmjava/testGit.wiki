@@ -53,7 +53,7 @@ kubelet 和 kube-proxy
 *
 ***
 * kubernetes集群安装配置
-1. http://blog.51cto.com/wwdhks/2154711
+1. http://blog.51cto.com/wwdhks/2154711  [ok]
 2. https://blog.csdn.net/real_myth/article/details/78719244
 3. https://m.aliyun.com/yunqi/articles/79486
 4. https://www.cnblogs.com/zhenyuyaodidiao/p/6501434.html
