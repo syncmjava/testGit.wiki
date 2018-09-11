@@ -66,3 +66,7 @@ kubelet 和 kube-proxy
 
 10. http://blog.51cto.com/ylw6006/2071845
 11. alias kubectl=" kubectl -s http://192.168.196.133:8080"
+
+***
+* 搭建docker私有仓库，建立k8s集群 [实用]
+    1. https://www.cnblogs.com/djhull/archive/2016/12/02/6125130.html
