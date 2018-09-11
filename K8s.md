@@ -62,6 +62,7 @@ kubelet 和 kube-proxy
 7. https://www.cnblogs.com/CloudMan6/p/8667779.html
 8. kubectl describe pod PodName
 9.k8s 安装报错details: (open /etc/docker/certs.d/registry.access.redhat.com/redhat-ca.crt: no such file or
-  1. https://blog.csdn.net/qq_15206589/article/details/81513178
+    1. https://blog.csdn.net/qq_15206589/article/details/81513178
 
 10. http://blog.51cto.com/ylw6006/2071845
+11. alias kubectl=" kubectl -s http://192.168.196.133:8080"
