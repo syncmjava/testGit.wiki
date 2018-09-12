@@ -26,3 +26,7 @@
 1. https://blog.csdn.net/stubborn_cow/article/details/48468583
 * MySQL中一些查看事务和锁情况的常用语句
 1. https://blog.csdn.net/zyz511919766/article/details/49335729
+
+***
+* [はじめてのMySQL。意外と知らない3つのTips ](http://developers.gnavi.co.jp/entry/mysql-tips)
+
