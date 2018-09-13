@@ -32,3 +32,20 @@ A successful Git branching model	https://nvie.com/posts/a-successful-git-branchi
 
 プログラミングに関する法則・原則一覧	https://qiita.com/hirokidaichi/items/d6c473d8011bd9330e63
 
+***
+１） SQLインジェクション->SQL注入
+２） OSコマンド・インジェクション-> OS命令注入
+３） パス名パラメータの未チェック／ディレクトリ・トラバーサル->目录遍历漏洞
+４） セッション管理の不備->会话劫持
+５） クロスサイト・スクリプティング->XSS跨站脚本攻击
+６） CSRF（クロスサイト・リクエスト・フォージェリ）->CSRF跨站请求伪造
+７） HTTPヘッダ・インジェクション->HTTP头注入 
+８） メールヘッダ・インジェクション->邮件头注入
+９） クリックジャッキング->URL跳转漏洞
+１０） バッファオーバーフロー->缓冲区溢出
+１１） アクセス制御や認可制御の欠落->权限漏洞
+
+https://www.ipa.go.jp/security/vuln/websecurity.html
+https://www.ipa.go.jp/files/000017316.pdf
+
+
