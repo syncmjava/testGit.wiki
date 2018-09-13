@@ -6,6 +6,7 @@
   4. https://segmentfault.com/a/1190000007341556
   5. https://blog.csdn.net/m0_38110132/article/details/79652962
   6. https://www.cnblogs.com/haitaofeiyang/category/1097778.html
+  7. http://itdoc.hitachi.co.jp/manuals/link/cosmi_v0950/03Y0430D/EY040139.HTM
 
 ***
 1. https://dev.classmethod.jp/etc/drawing_tools/
