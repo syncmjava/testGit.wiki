@@ -10,3 +10,7 @@
 2. http://www.cnblogs.com/shishanyuan/p/4701510.html
 3. Linux安装单机版Spark(CentOS7+Spark2.1.1+Scala2.12.2)
     1. https://blog.csdn.net/pucao_cug/article/details/72377219
+
+***
+* Datasets
+   1. https://www.kaggle.com/datasets
