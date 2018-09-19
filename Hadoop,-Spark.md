@@ -14,3 +14,7 @@
 ***
 * Datasets
    1. https://www.kaggle.com/datasets
+
+***
+* 回归评价指标MSE、RMSE、MAE、R-Squared
+   1. https://blog.csdn.net/skullFang/article/details/79107127
