@@ -24,3 +24,4 @@
 ***
 * db
 1. https://dbeaver.io/
+2. A5:SQL Mk-2 2.13.2
