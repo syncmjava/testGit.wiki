@@ -12,6 +12,9 @@
   2. http://www.atmarkit.co.jp/ait/articles/0504/02/news005.html
   3. http://equj65.net/tech/java8hotspot/
   4. http://www.atmarkit.co.jp/ait/articles/0504/02/news005.html
+* CMS(Concurrent Mark-Sweep)
+  1. https://blog.csdn.net/z69183787/article/details/52767755
+  2. https://docs.oracle.com/javase/10/gctuning/concurrent-mark-sweep-cms-collector.htm#JSGCT-GUID-FF8150AC-73D9-4780-91DD-148E63FA1BFF
 
 ***
 1. https://dev.classmethod.jp/etc/drawing_tools/
