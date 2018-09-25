@@ -24,6 +24,7 @@
    1. https://blog.csdn.net/liuxigiant/article/details/51692536
 * GC调优实战
    1. https://www.cnblogs.com/onmyway20xx/p/6626567.html
+   2. https://blog.csdn.net/zhoutao198712/article/details/7831880
 
 ***
 1. https://dev.classmethod.jp/etc/drawing_tools/
