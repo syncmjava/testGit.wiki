@@ -20,7 +20,7 @@
    1. https://blog.csdn.net/u013276277/article/details/78538374
    2. http://developer.51cto.com/art/201201/312020.htm
    3. http://www.cnblogs.com/ostenant/p/9696226.html
-* 
+* Tomcat GC情况
    1. https://blog.csdn.net/liuxigiant/article/details/51692536
 
 ***
