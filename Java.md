@@ -16,6 +16,10 @@
   1. https://blog.csdn.net/z69183787/article/details/52767755
   2. https://docs.oracle.com/javase/10/gctuning/concurrent-mark-sweep-cms-collector.htm#JSGCT-GUID-FF8150AC-73D9-4780-91DD-148E63FA1BFF
 
+* linux下查看java虚拟机（JVM）GC情况
+   1. https://blog.csdn.net/u013276277/article/details/78538374
+   2. http://developer.51cto.com/art/201201/312020.htm
+
 ***
 1. https://dev.classmethod.jp/etc/drawing_tools/
 2. https://www.draw.io/
