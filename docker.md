@@ -23,3 +23,6 @@
 6. https://yq.aliyun.com/articles/221687
 7. https://blog.csdn.net/nklinsirui/article/details/80581286#centos-rhel-fedora
 8. https://blog.csdn.net/u011394397/article/details/54584819
+
+* run mysql image
+1. https://blog.csdn.net/xiaolyuh123/article/details/72629300
