@@ -70,3 +70,5 @@ kubelet 和 kube-proxy
 ***
 * 搭建docker私有仓库，建立k8s集群 [实用]
     1. https://www.cnblogs.com/djhull/archive/2016/12/02/6125130.html
+* Sidecar原理分析
+    1. https://blog.csdn.net/chengqiuming/article/details/80860822
