@@ -30,3 +30,5 @@
 ***
 * [はじめてのMySQL。意外と知らない3つのTips ](http://developers.gnavi.co.jp/entry/mysql-tips)
 
+* 分布式事务XA
+   1. https://blog.csdn.net/luckyjiuyi/article/details/46955337
