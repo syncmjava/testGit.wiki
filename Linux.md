@@ -13,7 +13,6 @@ actor
 * https://akka.io/
 
 ***
-kubectl
-* https://www.oschina.net/question/2601623_2159584
-* https://yq.aliyun.com/articles/149595
-* https://www.cnblogs.com/HCT118/p/5792244.html
+* Cgroups, OOM
+  1. http://blog.chinaunix.net/uid-20788636-id-4308527.html
+  2. https://blog.csdn.net/wh8_2011/article/details/52711344
