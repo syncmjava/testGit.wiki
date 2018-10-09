@@ -72,3 +72,14 @@ kubelet 和 kube-proxy
     1. https://www.cnblogs.com/djhull/archive/2016/12/02/6125130.html
 * Sidecar原理分析
     1. https://blog.csdn.net/chengqiuming/article/details/80860822
+
+***
+* k8s
+  1. https://www.kubernetes.org.cn/4256.html
+  2. https://blog.csdn.net/carter115/article/details/50986531
+  3. https://qiita.com/mihirat/items/ebb0833d50c882398b0f
+  4. https://kubernetes.io/docs/tasks/tools/install-kubectl/#configure-kubectl
+  5. https://blog.csdn.net/liumiaocn/article/details/73913597
+  6. https://yq.aliyun.com/articles/221687
+  7. https://blog.csdn.net/nklinsirui/article/details/80581286#centos-rhel-fedora
+  8. https://blog.csdn.net/u011394397/article/details/54584819
