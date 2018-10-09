@@ -31,3 +31,8 @@
 
 * run mysql image
 1. https://blog.csdn.net/xiaolyuh123/article/details/72629300
+
+* Docker镜像和容器的理解
+1. http://dockone.io/article/783
+2. https://blog.csdn.net/xfyimengweima1314/article/details/79046873
+3. https://www.cnblogs.com/adolfmc/p/7109342.html
