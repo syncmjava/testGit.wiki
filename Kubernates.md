@@ -83,3 +83,9 @@ kubelet 和 kube-proxy
   6. https://yq.aliyun.com/articles/221687
   7. https://blog.csdn.net/nklinsirui/article/details/80581286#centos-rhel-fedora
   8. https://blog.csdn.net/u011394397/article/details/54584819
+
+***
+kubectl
+* https://www.oschina.net/question/2601623_2159584
+* https://yq.aliyun.com/articles/149595
+* https://www.cnblogs.com/HCT118/p/5792244.html
