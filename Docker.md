@@ -15,10 +15,6 @@
 3. https://blog.csdn.net/jiekou0376/article/details/80454808
 4. https://blog.csdn.net/xjj1314/article/details/76697161
 
-* linux
-1. http://blog.chinaunix.net/uid-20788636-id-4308527.html
-2. https://blog.csdn.net/wh8_2011/article/details/52711344
-
 * run mysql image
   1. https://blog.csdn.net/xiaolyuh123/article/details/72629300
 
