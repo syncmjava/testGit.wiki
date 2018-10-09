@@ -4,6 +4,9 @@
 1. https://docs.docker.com/get-started/part4/#set-up-your-swarm
 2. http://yum.oracle.com/getting-started.html
 
+* 常用命令
+1. https://blog.csdn.net/yufei_java/article/details/78739667
+
 * sudo /sbin/vboxconfig
 1. yum install gcc
 2. sudo yum install "kernel-devel-uname-r == $(uname -r)"
