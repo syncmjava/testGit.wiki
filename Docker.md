@@ -6,6 +6,8 @@
 
 * 常用命令
 1. https://blog.csdn.net/yufei_java/article/details/78739667
+* 阿里云Docker加速器
+1. https://blog.csdn.net/u010716706/article/details/60962061
 
 * sudo /sbin/vboxconfig
 1. yum install gcc
