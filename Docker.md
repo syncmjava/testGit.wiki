@@ -1,8 +1,9 @@
 * https://knowledge.sakura.ad.jp/13265/
 
 * swarm
-1. https://docs.docker.com/get-started/part4/#set-up-your-swarm
-2. http://yum.oracle.com/getting-started.html
+  1. https://docs.docker.com/get-started/part4/#set-up-your-swarm
+  2. http://yum.oracle.com/getting-started.html
+  3. https://www.jianshu.com/p/25c529e3a3e6
 
 * 常用命令
 1. https://blog.csdn.net/yufei_java/article/details/78739667
