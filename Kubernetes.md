@@ -3,6 +3,7 @@
    2. https://www.cnblogs.com/skymyyang/p/9067280.html
    3. https://etcd.readthedocs.io/en/latest/index.html
 * flannel
+   1. https://blog.csdn.net/kikajack/article/details/80427685
 * docker
 * kube-apiserver
 * kube-controller-manager 
