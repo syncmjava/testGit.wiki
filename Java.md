@@ -32,7 +32,7 @@
 * JVM G1详解
    1. https://blog.csdn.net/ZYC88888/article/details/80353357
 
-* 
+* jvm的PermGen与Metaspace
    1. https://segmentfault.com/a/1190000012577387
 
 ***
