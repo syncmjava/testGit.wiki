@@ -6,4 +6,5 @@
 ***
 
 * Gradle User Guide
-1. http://gradle.monochromeroad.com/docs/userguide/userguide.html
+  1. http://gradle.monochromeroad.com/docs/userguide/userguide.html
+  2. https://dev.classmethod.jp/server-side/migrate-java9-with-gradle/
