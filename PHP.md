@@ -15,3 +15,4 @@
 
 * laravel
 1. https://laravel.com/docs/5.7/container
+2. php artisan serve --port=9001
