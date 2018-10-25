@@ -24,3 +24,5 @@
   2. https://blog.csdn.net/xfyimengweima1314/article/details/79046873
   3. https://www.cnblogs.com/adolfmc/p/7109342.html
   4. https://blog.csdn.net/nzyalj/article/details/79177291
+* oracle镜像
+  1. https://blog.csdn.net/zwx521515/article/details/77982884
