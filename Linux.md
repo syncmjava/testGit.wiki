@@ -19,3 +19,6 @@ actor
 ***
 * namespace
   1. https://www.cnblogs.com/sparkdev/p/9365405.html
+
+***
+* https://docs.oracle.com/en/database/oracle/oracle-database/18/xeinl/procedure-installing-oracle-database-xe.html
