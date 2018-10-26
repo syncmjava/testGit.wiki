@@ -30,3 +30,5 @@
   3. https://hub.docker.com/r/mritschel/oracle12cr2_base/
   4. https://blog.csdn.net/ericleiy/article/details/78853519
   5. https://hub.docker.com/r/sath89/oracle-12c/
+* 不足
+  1. http://tekitoh-memdhoi.info/views/734
