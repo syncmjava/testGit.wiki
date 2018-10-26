@@ -2,3 +2,5 @@
 * composer create-project --prefer-dist laravel/laravel laravel-demo
 * https://blog.csdn.net/Coder_Chang/article/details/78209160
 * php artisan serve --port=9001
+*oracle接続設定 
+  1. http://hikeshiya.hatenablog.com/entry/2018/03/22/131342
