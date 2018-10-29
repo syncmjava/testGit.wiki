@@ -7,6 +7,14 @@
   2. https://github.com/yajra/laravel-oci8
 * composer require yajra/laravel-oci8:"5.7.*"
 * php artisan vendor:publish --tag=oracle
+* artisan migrate
+  1. php artisan migrate:refresh
+  2. https://blog.sbot.io/articles/12
+
+
+
+***
+
 * docker run -d -p 1521:1521 --name oracle_12c registry.aliyuncs.com/helowin/oracle_11g
 * docker run -d -p 8080:8080 -p 1521:1521 -v /my/oracle/data:/u01/app/oracle --name oracle_12c sath89/oracle-12c
 * docker run -d -p 8080:8080 -p 1521:1521 -v /my/oracle/data:/u01/app/oracle -e DBCA_TOTAL_MEMORY=1024 sath89/oracle-12c
