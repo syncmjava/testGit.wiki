@@ -25,3 +25,5 @@
   1. https://medium.com/@dinotedesco/using-laravel-5-5-resources-to-create-your-own-json-api-formatted-api-2c6af5e4d0e8
 
 ***
+* running-stored-procedures
+1. https://laracasts.com/discuss/channels/general-discussion/running-stored-procedures
