@@ -18,3 +18,10 @@
 * docker run -d -p 1521:1521 --name oracle_12c registry.aliyuncs.com/helowin/oracle_11g
 * docker run -d -p 8080:8080 -p 1521:1521 -v /my/oracle/data:/u01/app/oracle --name oracle_12c sath89/oracle-12c
 * docker run -d -p 8080:8080 -p 1521:1521 -v /my/oracle/data:/u01/app/oracle -e DBCA_TOTAL_MEMORY=1024 sath89/oracle-12c
+
+
+***
+* json-api
+  1. https://medium.com/@dinotedesco/using-laravel-5-5-resources-to-create-your-own-json-api-formatted-api-2c6af5e4d0e8
+
+***
