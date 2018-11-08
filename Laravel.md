@@ -27,3 +27,4 @@
 ***
 * running-stored-procedures
 1. https://laracasts.com/discuss/channels/general-discussion/running-stored-procedures
+2. https://yajrabox.com/docs/laravel-oci8/master/stored-procedure
