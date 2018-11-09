@@ -1,5 +1,6 @@
 * npm
-* https://www.cnblogs.com/zycbloger/p/6210049.html
+1. https://www.cnblogs.com/zycbloger/p/6210049.html
+2. https://blog.csdn.net/Metal1/article/details/53790360
 
 ***
 
