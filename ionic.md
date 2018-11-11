@@ -9,5 +9,5 @@
 * https://github.com/spilledyear/igStart
 
 ***
-* 二维码扫描
+* 二维码扫描QR Scanner ZBar
 1. https://www.jianshu.com/p/45f8b44b9a42
