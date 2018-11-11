@@ -7,3 +7,7 @@
 
 * https://www.jianshu.com/p/adebe9d9bd9b
 * https://github.com/spilledyear/igStart
+
+***
+* 二维码扫描
+1. https://www.jianshu.com/p/45f8b44b9a42
