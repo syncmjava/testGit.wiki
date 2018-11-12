@@ -13,3 +13,7 @@
 1. https://www.jianshu.com/p/45f8b44b9a42
 * qrcode-generator
 1. https://www.the-qrcode-generator.com/
+
+
+***
+1. ionic cordova run browser
