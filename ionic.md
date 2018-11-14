@@ -18,3 +18,7 @@
 ***
 1. ionic cordova run browser
 2. https://ionicframework.com/docs/cli/cordova/run/
+
+
+***
+https://blog.csdn.net/liufang1991/article/details/77529736
