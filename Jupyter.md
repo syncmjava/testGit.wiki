@@ -8,3 +8,4 @@
 
 ***
 * https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/install.html
+* https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/internals.html
