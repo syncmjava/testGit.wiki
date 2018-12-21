@@ -11,3 +11,5 @@
 * https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/internals.html
 
 * https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/exporting.html#id1
+
+* https://ndres.me/post/best-jupyter-notebook-extensions/
