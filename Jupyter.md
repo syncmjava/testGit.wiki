@@ -1,1 +1,7 @@
-pip install ipython-autoimport
+* pip install ipython-autoimport
+
+***
+* install  python3
+* install  Anaconda3
+* python -m pip install --upgrade pip
+* pip install jupyter_contrib_nbextensions
