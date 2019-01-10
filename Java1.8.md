@@ -8,3 +8,4 @@ XXX.stream().collect(Collectors.groupingby(E:: id));
 1. https://docs.oracle.com/javase/8/docs/technotes/guides/io/
 2. https://docs.oracle.com/javase/tutorial/essential/io/fileio.html
 3. https://www.cnblogs.com/shawshawwan/p/10027679.html
+4. https://blog.csdn.net/qq_37267015/article/details/79015278
