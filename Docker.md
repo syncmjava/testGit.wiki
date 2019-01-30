@@ -18,7 +18,11 @@
 
 * run mysql image
   1. https://blog.csdn.net/xiaolyuh123/article/details/72629300
-
+  2. 
+  ```
+   $ docker run --name some-mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
+   $ docker run --name some-mysql -v /mysql/data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
+  ```
 * Docker镜像和容器的理解
   1. http://dockone.io/article/783
   2. https://blog.csdn.net/xfyimengweima1314/article/details/79046873
