@@ -23,6 +23,12 @@
    $ docker run --name some-mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
    $ docker run --name some-mysql -v /mysql/data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
    $ sudo docker cp /root/xxx cae7ffe12ca5:/root/xxx
+   $ docker exec -it some-mysql bash
+   $ mysql -uroot -p123456
+   mysql> CREATE USER 'test'@'localhost' IDENTIFIED BY 'test_0066';
+   mysql> GRANT ALL PRIVILEGES ON  test.* TO 'test'@'localhost';
+   $ mysql -utest -ptest_0066 test< /root/xxx/xxx.dump
+
   ```
 * Docker镜像和容器的理解
   1. http://dockone.io/article/783
