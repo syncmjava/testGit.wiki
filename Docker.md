@@ -21,7 +21,7 @@
   2. 
   ```
    $ docker run --name some-mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
-   $ docker run --name some-mysql -v /mysql/data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
+   $ docker run --name some-mysql -p 3306:3306 -v /mysql/data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
    $ sudo docker cp /root/xxx cae7ffe12ca5:/root/xxx
    $ docker exec -it some-mysql bash
    $ mysql -uroot -p123456
