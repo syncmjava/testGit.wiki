@@ -1,2 +1,2 @@
 * Gatling
-  ** https://gatling.io/
+  * https://gatling.io/
