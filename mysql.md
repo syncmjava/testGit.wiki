@@ -37,3 +37,10 @@
 
 ***
 * https://blog.csdn.net/u012485016/article/details/78747168
+
+***
+* heidisql
+
+***
+
+***
