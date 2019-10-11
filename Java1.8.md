@@ -10,3 +10,8 @@ XXX.stream().collect(Collectors.groupingby(E:: id));
 3. https://www.cnblogs.com/shawshawwan/p/10027679.html
 4. https://blog.csdn.net/qq_37267015/article/details/79015278
 5. http://tutorials.jenkov.com/java-nio/index.html
+
+***
+* java.util.function
+  * Function 
+  * BiFunction
