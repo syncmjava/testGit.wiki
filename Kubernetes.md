@@ -98,3 +98,7 @@ kubectl
 
 ***
 * https://www.cnblogs.com/craigtaylor/archive/2019/06/04/10971231.html
+
+***
+window10 docker for desktop
+* https://www.cnblogs.com/anhaogoon/p/11743389.html
