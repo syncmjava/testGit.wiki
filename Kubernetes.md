@@ -102,3 +102,5 @@ kubectl
 ***
 window10 docker for desktop
 * https://www.cnblogs.com/anhaogoon/p/11743389.html
+access-control
+* https://github.com/kubernetes/dashboard/tree/master/docs/user/access-control#authorization-header
