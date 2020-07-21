@@ -18,8 +18,8 @@ XXX.stream().collect(Collectors.groupingby(E:: id));
 ***
 * BiConsumer
 * BinaryOperator
-Function
-org.apache.commons.lang3.tuple.Pair
-import com.google.common.collect.HashBasedTable;
-import com.google.common.collect.Table;
-map.getOrDefault
+* Function
+* org.apache.commons.lang3.tuple.Pair
+* import com.google.common.collect.HashBasedTable;
+* import com.google.common.collect.Table;
+* map.getOrDefault
