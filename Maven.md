@@ -7,3 +7,9 @@
     </mirror>
 </code>
 </pre>
+
+* 
+***
+```
+mvn --settings .settings.xml package -pl spring-cloud-zookeeper-sample
+```
