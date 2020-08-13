@@ -51,3 +51,7 @@
 
 ***
 1. https://www.cnblogs.com/sparkdev/p/9573248.html
+
+***
+https://www.cnblogs.com/LUA123/p/11428113.html
+docker inspect <image id>
