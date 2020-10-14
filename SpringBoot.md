@@ -17,3 +17,5 @@ import org.aopalliance.intercept.MethodInvocation;
 import org.springframework.aop.support.DefaultPointcutAdvisor;
 import org.springframework.aop.support.JdkRegexpMethodPointcut;
 import org.springframework.context.i18n.LocaleContextHolder;
+
+import org.springframework.boot.context.properties.NestedConfigurationProperty;
