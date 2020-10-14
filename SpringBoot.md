@@ -23,3 +23,5 @@ import org.springframework.web.filter.OncePerRequestFilter;
 
 import com.fasterxml.jackson.databind.SerializerProvider;
 import com.fasterxml.jackson.databind.ser.std.StdSerializer;
+
+import org.springframework.boot.autoconfigure.AutoConfigureAfter;
