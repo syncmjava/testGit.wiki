@@ -20,3 +20,6 @@ import org.springframework.context.i18n.LocaleContextHolder;
 
 import org.springframework.boot.context.properties.NestedConfigurationProperty;
 import org.springframework.web.filter.OncePerRequestFilter;
+
+import com.fasterxml.jackson.databind.SerializerProvider;
+import com.fasterxml.jackson.databind.ser.std.StdSerializer;
